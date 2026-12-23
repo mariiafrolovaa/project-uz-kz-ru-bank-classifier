@@ -56,25 +56,6 @@
 └── main.py                 # Интерактивный CLI-интерфейс
 ```
 
----
-
-## Установка и подготовка
-
-1. Создайте и активируйте виртуальное окружение (Python 3.12+):
-   ```bash
-   python -m venv .venv
-   # Windows:
-   .venv\Scripts\activate
-   # Linux / macOS:
-   source .venv/bin/activate
-   ```
-
-2. Установите зависимости:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
----
 
 ## Основные команды
 
