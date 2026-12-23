@@ -1,4 +1,4 @@
-"""Извлечение признаков из текста (паттерн Strategy + Template Method)."""
+"""Извлечение признаков из текста """
 
 import functools
 import re
@@ -69,7 +69,7 @@ def get_stopwords(
     language: Language,
     preserve_negations: bool = True,
 ) -> frozenset[str]:
-    """Возвращает стоп-слова для языка с безопасным fallback без падения на NLTK."""
+    """Возвращает стоп-слова для языка с безопасным фолбеком"""
     words: set[str] = set()
     nltk_lang = LANGUAGE_STOPWORDS.get(language)
     if nltk_lang:
@@ -92,7 +92,6 @@ def normalize(text: str) -> str:
 
 
 def normalize_key(text: str) -> str:
-    """Нормализация текста в канонический ключ для сравнения и дедупликации."""
     return " ".join(_WORD_RE.findall(normalize(text)))
 
 
@@ -116,7 +115,7 @@ def _build_word_ngrams(
 
 
 class FeatureExtractor(ABC):
-    """Превращает текст в список признаков (Template Method)."""
+    """Превращает текст в список признаков."""
 
     def __call__(self, text: str) -> list[str]:
         if not text or not text.strip():

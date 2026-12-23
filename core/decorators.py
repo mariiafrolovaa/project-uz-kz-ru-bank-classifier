@@ -9,7 +9,7 @@ logger = logging.getLogger(__name__)
 
 
 def timed[**P, R](func: Callable[P, R]) -> Callable[P, R]:
-    """Логирует время выполнения функции на уровне DEBUG."""
+    """Логирует время выполнения функции"""
 
     @functools.wraps(func)
     def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:

@@ -77,7 +77,7 @@ class NaiveBayes:
     @timed
     def fit(self, texts: Sequence[str], labels: Sequence[str]) -> Self:
         if len(texts) != len(labels):
-            raise ValueError(f"texts и labels разной длины: {len(texts)} != {len(labels)}")
+            raise ValueError(f"texts и labels разной длины")
         if not texts:
             raise EmptyDatasetError("Обучающая выборка пуста")
         features_list = [self.extractor(text) for text in texts]
@@ -91,7 +91,7 @@ class NaiveBayes:
         """Обучает модель на уже извлечённых признаках."""
         if len(features_list) != len(labels):
             raise ValueError(
-                f"features_list и labels разной длины: {len(features_list)} != {len(labels)}"
+                f"features_list и labels разной длины"
             )
         if not features_list:
             raise EmptyDatasetError("Обучающая выборка пуста")
@@ -114,13 +114,13 @@ class NaiveBayes:
 
     def predict(self, text: str) -> Prediction:
         if not self._class_docs:
-            raise NotFittedError("Сначала вызовите fit()")
+            raise NotFittedError("NoFittedError")
         return self.predict_features(self.extractor(text))
 
     def predict_features(self, features: Sequence[str]) -> Prediction:
         """Предсказывает класс по готовым признакам."""
         if not self._class_docs:
-            raise NotFittedError("Сначала вызовите fit()")
+            raise NotFittedError("NoFittedError")
 
         known = [f for f in features if f in self._vocab]
         scores: dict[str, float] = {}
