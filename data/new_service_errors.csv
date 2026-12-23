@@ -1,0 +1,31 @@
+text,lang,topic_path
+"Хочу подключить услугу уведомлений о каждой операции по карте.",ru,услуги/подключить
+"Активируйте мне, пожалуйста, автоматическое пополнение мобильного счёта.",ru,услуги/подключить
+"Прошу отключить платные SMS-уведомления по карте.",ru,услуги/отключить
+"Как отказаться от услуги автоматического пополнения счёта?",ru,услуги/отключить
+"Подскажите, какие платные услуги сейчас подключены к моей карте?",ru,услуги/проверить
+"Где посмотреть список активных подписок и дополнительных услуг?",ru,услуги/проверить
+"Hisobimga SMS xabarnoma xizmatini ulab bering.",uz-latn,услуги/подключить
+"Men kartam uchun avtomatik to‘lov xizmatini yoqmoqchiman.",uz-latn,услуги/подключить
+"Kartamdagi pullik SMS xabarnoma xizmatini o‘chirib tashlamoqchiman.",uz-latn,услуги/отключить
+"Avtomatik to‘lov xizmatidan qanday voz kechsam bo‘ladi?",uz-latn,услуги/отключить
+"Mening hisobimda qaysi qo‘shimcha xizmatlar faol ekanini bilmoqchiman.",uz-latn,услуги/проверить
+"Kartamga ulangan barcha pullik xizmatlarni qayerdan ko‘rsam bo‘ladi?",uz-latn,услуги/проверить
+"Ҳисобимга SMS хабарнома хизматини улаб беринг.",uz-cyrl,услуги/подключить
+"Картам учун автоматик тўлов хизматини ёқмоқчиман.",uz-cyrl,услуги/подключить
+"Картамдаги пуллик SMS хабарнома хизматини ўчирмоқчиман.",uz-cyrl,услуги/отключить
+"Автоматик тўлов хизматидан қандай воз кечсам бўлади?",uz-cyrl,услуги/отключить
+"Ҳисобимда қайси қўшимча хизматлар фаол эканини билмоқчиман.",uz-cyrl,услуги/проверить
+"Картамга уланган пуллик хизматлар рўйхатини қаердан кўраман?",uz-cyrl,услуги/проверить
+"Mağan karta boiynşa SMS habarlandyru qyzmetin qosyp beriñiz.",kk-latn,услуги/подключить
+"Avtomatty tölem qyzmetin qosqym keledi.",kk-latn,услуги/подключить
+"Kartamdağı aqyly SMS habarlandyru qyzmetin öşirip tastau kerek.",kk-latn,услуги/отключить
+"Avtomatty tölem qyzmetinen qalai bas tartamyn?",kk-latn,услуги/отключить
+"Menıñ kartama qanday qosymşa qyzmetter qosylğanyn bilmekşimin.",kk-latn,услуги/проверить
+"Kartamdağı belsendi aqyly qyzmetter tizimin qalai tekseremin?",kk-latn,услуги/проверить
+"Картам бойынша SMS хабарлама қызметін қосып беріңізші.",kk-cyrl,услуги/подключить
+"Автоматты төлем қызметін пайдаланғым келеді, оны қосыңыз.",kk-cyrl,услуги/подключить
+"Картамдағы ақылы SMS хабарлама қызметін өшіргім келеді.",kk-cyrl,услуги/отключить
+"Автоматты төлем қызметінен бас тартқым келеді.",kk-cyrl,услуги/отключить
+"Менің картама қандай қосымша қызметтер қосылғанын білгім келеді.",kk-cyrl,услуги/проверить
+"Картамдағы белсенді ақылы қызметтердің тізімін қайдан көремін?",kk-cyrl,услуги/проверить

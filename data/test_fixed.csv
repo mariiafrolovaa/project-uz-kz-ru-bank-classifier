@@ -1,0 +1,405 @@
+﻿text,lang,topic_path
+"Сәлеметсіз бе, менің картамның балансын тексеріп беріңізші.",kk-cyrl,баланс
+"Жеке кабинетте теңгерім көрінбей тұр, қанша ақша барын тексеріңізші.",kk-cyrl,баланс
+Негізгі картамдағы ағымдағы қалдықты шығарып беріңізші.,kk-cyrl,баланс
+Картамдағы қалдық туралы СМС жіберіп бере аласыз ба?,kk-cyrl,баланс
+Жақын маңдағы бөлімшеге жазылғым келеді.,kk-cyrl,запись_в_отделение
+Кеңсеге келу уақытын брондағым келеді.,kk-cyrl,запись_в_отделение
+Алдын ала кезекке жазылуға бола ма?,kk-cyrl,запись_в_отделение
+Ертеңге кеңсеге қабылдауға орын бар ма?,kk-cyrl,запись_в_отделение
+Картамды қайтадан белсенді ету үшін не істеуім керек?,kk-cyrl,карты/привязать
+"Жоғалды деп ойлаған картам күртемнің қалтасында екен, бүгін таңертең тауып алдым. Оны қайта белсендіре аламын ба?",kk-cyrl,карты/привязать
+Бар картаны қалай тіркей аламын?,kk-cyrl,карты/привязать
+Картам жоқ.,kk-cyrl,карты/украденная_или_потерянная
+"Картамды таба алмай жатырмын, біреу ұрлап кеткен сияқты.",kk-cyrl,карты/украденная_или_потерянная
+Ұрланған картаға қатысты көмек қажет.,kk-cyrl,карты/украденная_или_потерянная
+"Көмектесіңіздерші, картамы жоғалтып алдым.",kk-cyrl,карты/украденная_или_потерянная
+Бір жылға капиталдандыруы бар салым рәсімдегім келеді.,kk-cyrl,новый_продукт/вклад
+Пайызын жоғалтпай ақша шешіп алуға болатын депозит керек еді.,kk-cyrl,новый_продукт/вклад
+Жинақ шотын қосымшада қалай тез ашуға болады?,kk-cyrl,новый_продукт/вклад
+Картамдағы ақшаны жаңа депозитке аударғым келеді.,kk-cyrl,новый_продукт/вклад
+Qosymşada virtualdy kartany birden aşuğa bola ma?,kk-cyrl,новый_продукт/карта
+Qyzmet körsetui tegin kartany qalai räsimdeuge bolady?,kk-cyrl,новый_продукт/карта
+Nesie kartasyn räsimdeu üşin qayda habarlasamyn?,kk-cyrl,новый_продукт/карта
+Картаны үйге курьер арқылы жеткізумен тапсырыс беруге бола ма?,kk-cyrl,новый_продукт/карта
+Qosymşa karta aşu üşin ne isteuim kerek?,kk-cyrl,новый_продукт/карта
+Şotyma tagy bir karta bailap aşqym keledi.,kk-cyrl,новый_продукт/карта
+Жоғары кэшбэк беретін карта рәсімдегім келеді.,kk-cyrl,новый_продукт/карта
+"Сәлеметсіз бе, маған жаңа банктік карта ашып бересіз бе?",kk-cyrl,новый_продукт/карта
+Несие алу үшін қарыз алушыға қандай талаптар қойылады?,kk-cyrl,новый_продукт/кредит
+"Сәлеметсіз бе, маған несие рәсімдеуге көмектесе аласыз ба?",kk-cyrl,новый_продукт/кредит
+Несие алуға онлайн өтініш толтыруға көмектесіңізші.,kk-cyrl,новый_продукт/кредит
+"Зейнеткерлерге несие беріле ме, шарттары қандай?",kk-cyrl,новый_продукт/кредит
+"Кеңседегі банкоматтардың ешқайсысы істемейді, ал кассир ақша қабылдамайды.",kk-cyrl,отделение/жалоба
+"Бөлімше қызметкері маған дөрекі сөйлеп, көмектесуден бас тартты.",kk-cyrl,отделение/жалоба
+"Кеңседе электронды кезек аппараты істемейді, нағыз берекесіздік.",kk-cyrl,отделение/жалоба
+"Алдын ала жазылып келсем де, бәрібір жалпы кезекте күтуге тура келді.",kk-cyrl,отделение/жалоба
+Жақын маңдағы бөлімшенің мекенжайы мен телефонын айтыңызшы.,kk-cyrl,отделение/контакты
+Абай даңғылындағы кеңсеге тікелей қалай хабарласуға болады?,kk-cyrl,отделение/контакты
+Кеңсенің нақты мекенжайын немесе геолокациясын жіберіңізші.,kk-cyrl,отделение/контакты
+Бөлімшедегі менеджердің тікелей жұмыс телефоны қандай?,kk-cyrl,отделение/контакты
+Золотая Коронадан ақша түсті деген белгі мүлдем жоқ.,kk-cyrl,переводы/входящие/золотая_корона
+"Ақша жіберуші Алтын Тәжден сәтті кетті дейді, бірақ маған түспеді.",kk-cyrl,переводы/входящие/золотая_корона
+"Құрбым Алтын тәж арқылы ақша лақтырды, бірақ теңгерімім өзгерген жоқ.",kk-cyrl,переводы/входящие/золотая_корона
+"Қазір ғана Коронамен ақша аударды, әлі көрінбей тұр.",kk-cyrl,переводы/входящие/золотая_корона
+"Жіберуші түбіртекті көрсетті, ақша кеткен, ал маған жетпеді.",kk-cyrl,переводы/входящие/на_карту
+"Ақша аудардым деді, бірақ картамда әлі көрінбейді.",kk-cyrl,переводы/входящие/на_карту
+"Маған картаға ақша аударған еді, бірақ әлі түспеді.",kk-cyrl,переводы/входящие/на_карту
+"Танысым нөмірім бойынша ақша жіберді, бірақ балансым өзгерген жоқ.",kk-cyrl,переводы/входящие/на_карту
+"Анамның атына Корона арқылы ақша жіберуім керек еді, бірақ өтпей қойды.",kk-cyrl,переводы/исходящие/золотая_корона
+Коронамен ақша жіберуге лимит қойылған ба? Аудара алмай жатырмын.,kk-cyrl,переводы/исходящие/золотая_корона
+"Алтын Тәж аударымын рәсімдей алмай отырмын, жүйе қабылдамайды.",kk-cyrl,переводы/исходящие/золотая_корона
+Золотая Корона арқылы аударым жасағанда «операция орындалмады» деп шығады.,kk-cyrl,переводы/исходящие/золотая_корона
+СМС-кодты енгізгеннен кейін аударым бәрібір өтпей қалды.,kk-cyrl,переводы/исходящие/на_карту
+Неге мен басқа адамға ақша лақтыра алмаймын?,kk-cyrl,переводы/исходящие/на_карту
+"Танысыма ақша жіберу керек еді, қосымша аударымды бұғаттап тұр.",kk-cyrl,переводы/исходящие/на_карту
+"Картамда ақша жеткілікті, бірақ неге аударым жасалмайды?",kk-cyrl,переводы/исходящие/на_карту
+Мен қате шотқа ақша аударып қойдым!,kk-cyrl,переводы/исходящие/отменить
+"Мен транзакция жасадым, бірақ ақшаны өзім жоспарламаған шотқа жіберіп қойыппын.",kk-cyrl,переводы/исходящие/отменить
+транзакцияны тоқтату,kk-cyrl,переводы/исходящие/отменить
+Мен қате шотқа төлем жасап қойдым. Енді не істеуім керек?,kk-cyrl,переводы/исходящие/отменить
+Телефонымда тек сіздердің қосымшаларыңыз ғана қатып істейді.,kk-cyrl,приложение/зависает
+Неге қосымшаңыз осыншалықты көп қатады?,kk-cyrl,приложение/зависает
+Операция жасап жатқанда қосымша орта жолда қатып қалды.,kk-cyrl,приложение/зависает
+"Экран қатып қалды, ешбір батырма жұмыс істемей тұр.",kk-cyrl,приложение/зависает
+"Қосымша мүлдем ашылмай қойды, не істесем болады?",kk-cyrl,приложение/не_открывается
+"Ашқан кезде логотип тұрады да, әрі қарай жылжымайды.",kk-cyrl,приложение/не_открывается
+"Қосымшаның беті ашылмайды, тек дөңгелек айналып тұр.",kk-cyrl,приложение/не_открывается
+"Айфонда қосымша ашылмай жатыр, бірден ұшып кетеді.",kk-cyrl,приложение/не_открывается
+Телефоныма растау хабарламасы жетпей жатыр.,kk-cyrl,приложение/не_приходит_код
+Растау коды бар хабарлама әлі түспеді.,kk-cyrl,приложение/не_приходит_код
+Қосымшаға кіретін құпиясөзді ала алмай тұрмын.,kk-cyrl,приложение/не_приходит_код
+Қосымша авторизация кодын жібермей жатыр.,kk-cyrl,приложение/не_приходит_код
+Операциялар туралы ақылы хабарлауды тоқтатқым келеді.,kk-cyrl,услуги/отключить
+"Ай сайын бір қызмет үшін ақша ұстап жатыр, соны өшіру керек.",kk-cyrl,услуги/отключить
+"Енді бұл сервисті қолданбаймын, төлем алынбайтындай қылып өшіріңіз.",kk-cyrl,услуги/отключить
+"Картама байланған ақылы қызметтерді тексеріп, өшіріп беріңізші.",kk-cyrl,услуги/отключить
+Балалар картасына бақылау қызметін қосқым келеді.,kk-cyrl,услуги/подключить
+Автоматты түрде ақша аудару қызметін қалай қосуға болады?,kk-cyrl,услуги/подключить
+Маған шұғыл түрде хабарлама қызметін қосу қажет болып тұр.,kk-cyrl,услуги/подключить
+Пуш-хабарламалардың орнына СМС-хабарлауды қосып беріңізші.,kk-cyrl,услуги/подключить
+Қандай банк қызметтері үшін ақы төлеп жүргенімді білгім келеді.,kk-cyrl,услуги/проверить
+Қандай ақылы қызметтер белсенді екенін және олардың бағасын айтыңызшы.,kk-cyrl,услуги/проверить
+Жеке кабинетте барлық қосылған сервистердің тізімін қалай көремін?,kk-cyrl,услуги/проверить
+Қосымшада қандай жазылымдар бар екенін қай жерден көруге болады?,kk-cyrl,услуги/проверить
+Kartamdağy qaldyq turaly SMS jiberip bere alasyz ba?,kk-latn,баланс
+Telefon arqyly teñgerimdi bilu üşin qandai pärmen teru kerek?,kk-latn,баланс
+Qazir menin kartamda qanşa aqşa bar ekenin aityñyzşy?,kk-latn,баланс
+"Mağan kartamnyñ balansyn tez bilu kerek edi, jolyn aityñyzşy.",kk-latn,баланс
+Bölimşege kiru üşin aldyn ala talon aluğa bola ma?,kk-latn,запись_в_отделение
+Keñsege jeke mäselemen baruğa jazyluym qajet.,kk-latn,запись_в_отделение
+Ofiske mamannyñ keñesine jazylu kerek.,kk-latn,запись_в_отделение
+Bölimşedegi mamanğa kiruge uaqyt belgilеu kerek edi.,kk-latn,запись_в_отделение
+"Kartamdy qaita belsendırgım keledı; joğalttym dep oilağan edım, bıraq kürtemnıñ qaltasynan qaita tauyp aldym.",kk-latn,карты/привязать
+Qosymshada kartam körinbei tur. Ony qalai qosamyn?,kk-latn,карты/привязать
+Buryn jogaltyp alǵan kartamdy tauyp aldym. Qaita qosa alamyn ba?,kk-latn,карты/привязать
+"Kartamdy joğaltyp aldym, mağan jañasy kerek.",kk-latn,карты/украденная_или_потерянная
+"Kartamdy taba almai jatyrmyn! Ne ısteuım qajet? Kartam ūrlanğan jağdaida, eñ aldymen ne ısteuım kerek?",kk-latn,карты/украденная_или_потерянная
+Joğalğan kartamady tabuğa kömektese alasyz ba?,kk-latn,карты/украденная_или_потерянная
+Kartamdy joğaltyp aldym! Endı ne ısteuım kerek?,kk-latn,карты/украденная_или_потерянная
+Aqşa jinau üşin qandai depozit türin aşqan dūrys?,kk-latn,новый_продукт/вклад
+"Bos aqşamdy depozitke ornalastyraiyn dep edim, neden bastaimyn?",kk-latn,новый_продукт/вклад
+Mobildi qosymşada şetel valiutasymen salym aşuğa bola ma?,kk-latn,новый_продукт/вклад
+Bir jylğa kapitaldandyruy bar salym räsimdegim keledi.,kk-latn,новый_продукт/вклад
+Jaña kartany bank bölimşesine barmay-aq ashuga bola ma?,kk-latn,новый_продукт/карта
+Jaña karta alǵym keledi. Qai jerge jüginuim kerek?,kk-latn,новый_продукт/карта
+Bankte debit kartany ashý mümkindigi bar ma?,kk-latn,новый_продукт/карта
+Mağan qanşa somağa deiin nesie maqūldanuy mümkin ekenin bilgim keledi.,kk-latn,новый_продукт/кредит
+Nesie alu üşin qaryz aluşyğa qandai talaptar qoiylady?,kk-latn,новый_продукт/кредит
+"Avtonesie räsimdegim keledi, ol üşin qandai qūjattar qajet?",kk-latn,новый_продукт/кредит
+Tauardy bölip töleuge alu üşin qaida ötinim beremin?,kk-latn,новый_продукт/кредит
+"Filialdağy tärtipsizdikti tekserip beriñizşi, servis öte naşar.",kk-latn,отделение/жалоба
+"Keñse işindegi bankomattar istemeidi, al kassa aqşa qabyldamaidy.",kk-latn,отделение/жалоба
+"Bölimşedegi menedjerdiñ jümisynan köñilim qaldy, qaida şağymdanamyn?",kk-latn,отделение/жалоба
+"Kezekte bir sağattan astam tūrdym, biraq eşkim qabyldamady.",kk-latn,отделение/жалоба
+Jaqyn mañdağy bölimşeniñ mekenjaiy men telefonyn aityñyzşy.,kk-latn,отделение/контакты
+"Keñsege baraiyn dep edim, mekenjaiy men jümis uaqytyn jazyñyzşy.",kk-latn,отделение/контакты
+Bas keñse qai köşede ornalasqanyn aityp bere alasyz ba?,kk-latn,отделение/контакты
+Qosymşadan barlyq bölimşelerdiñ tizimi men nömirlerin qaidan köremin?,kk-latn,отделение/контакты
+"Dosym Altyn Täjben aqşa audarğan, onyñ şotynan şeşildi, al mağan jetpedi.",kk-latn,переводы/входящие/золотая_корона
+"Sälemetsiz be, Altyn täj arqyly mağan aqşa tüspei jatyr, ne isteimin?",kk-latn,переводы/входящие/золотая_корона
+"Bireu mağan Altyn täjben aqşa laqtyrdy, biraq qosymşada eşteñe özgermedi.",kk-latn,переводы/входящие/золотая_корона
+"Ağam Altyn täjben aqşa audardy, biraq kartama äli tüsken joq.",kk-latn,переводы/входящие/золотая_корона
+Menin kartama kelui tiis audarym nege tüspei jatyr?,kk-latn,переводы/входящие/на_карту
+"Şetelden kartama aqşa jiberildi, qaşan tüsedi?",kk-latn,переводы/входящие/на_карту
+"Sälemetsiz be, kartama aqşa audaryldy, biraq äli tüspedi.",kk-latn,переводы/входящие/на_карту
+Kartama jiberilgen qarajattyñ qaidan bögeliп qalğanyn tekseriñizşi.,kk-latn,переводы/входящие/на_карту
+Altyn Täj arqyly aqşa audaru qyzmeti nege istemei tūr?,kk-latn,переводы/исходящие/золотая_корона
+"Aluşynyñ derekterin engizdim, biraq Altyn täjben audarym ötpeidi.",kk-latn,переводы/исходящие/золотая_корона
+Basqa memleketke Koronamen aqşa audaru sätsiz ötti.,kk-latn,переводы/исходящие/золотая_корона
+"Operasia sätsiz ayaqtaldy dep şyğady, Altyn täjben aqşa ketpeidi.",kk-latn,переводы/исходящие/золотая_корона
+Telefon nömirі arqyly aqşa laqtyruğa bolmai tūr.,kk-latn,переводы/исходящие/на_карту
+"Rastau kodyn jazdym, biraq aqşa bärіbіr ketpedi.",kk-latn,переводы/исходящие/на_карту
+Nege menin kartamnan audarymdar jabylğan?,kk-latn,переводы/исходящие/на_карту
+"Aluşynyñ kartasyn engizdim, biraq audarym ötpеidi.",kk-latn,переводы/исходящие/на_карту
+"Mağan şūğyl kömek qajet. Tölemdı qate şot nömırıne jıberıp alğanymdy tüsındım. Sandardy teru kezınde qate jıberıppın. Ötınemın, audarymdy qazır toqtatyñyzşy. Qoldanbada mūndai mümkındık joq eken.",kk-latn,переводы/исходящие/отменить
+Tölem jıbergende qatelık kettı — şot nömırın dūrys termeppın (sannan qate ketken). Operasiany boldyrmai tastai alasyz ba?,kk-latn,переводы/исходящие/отменить
+"Keşe päter aqysyn qate şottan tölep qoiyppyn. Būl tölem erteñ mındettı türde ötuı kerek, sondyqtan ony dūrys şotqa bağyttap bere alasyz ba?",kk-latn,переводы/исходящие/отменить
+"Baiqamai, aqşany qate şotqa audaryp jıberıppın.",kk-latn,переводы/исходящие/отменить
+"Telefonymda qosymşa qatyp qaldy, şyğa almai tūrmyn.",kk-latn,приложение/зависает
+"Qosymşa tejeliп, qatelik şyğara beredi.",kk-latn,приложение/зависает
+"Qosymşa müldem qozğalmai qaldy, jauap bermeidi.",kk-latn,приложение/зависает
+"Bügin qosymşa qatty lağ berip tūr, ne bolğan?",kk-latn,приложение/зависает
+"Qosymşa işine kirgizbeidi, birden şyğaryp jiberedi.",kk-latn,приложение/не_открывается
+Jeke paraqşama kiru üşin qosymşany aşa almai tūrmyn.,kk-latn,приложение/не_открывается
+Tüsten beri qosymşağa kire almai qoidym.,kk-latn,приложение/не_открывается
+"Aq ekran şyğyp tūrady da, qosymşa aşylmaidy.",kk-latn,приложение/не_открывается
+Nege kiru kody kelmei qoidy?,kk-latn,приложение/не_приходит_код
+"Bir rettik qupiiasözdi qaita-qaita sūrattym, biraq habarlama joq.",kk-latn,приложение/не_приходит_код
+Qosymşağa kiru kezinde mäsele tuydy: kod müldem kelmeidi.,kk-latn,приложение/не_приходит_код
+Rastau kody kelmegendikten jüiege kire almai tūrmyn.,kk-latn,приложение/не_приходит_код
+"Ai saiyn aqşa ūstap jatyr, sol qyzmetti öşiru kerek.",kk-latn,услуги/отключить
+"Sälemetsiz be, kartamdağy bir qyzmetti öşirip bere alasyz ba?",kk-latn,услуги/отключить
+"Habarlama üşin komissia aludy toqtatyñyz, öşiremin.",kk-latn,услуги/отключить
+Şotymnan barlyq qosymşa qyzmetterdi alyp tastañyzşy.,kk-latn,услуги/отключить
+Operasialar turaly aqparat aludy qalai iske qosuğa bolady?,kk-latn,услуги/подключить
+"Būl qyzmetti büginnen bastap qoldanğym keledi, qosyp beriñizşi.",kk-latn,услуги/подключить
+Qyzmet körsetudiñ jaña paketine qosylğym keledi.,kk-latn,услуги/подключить
+Şotyma qosymşa opsia qosudy sūraimyn.,kk-latn,услуги/подключить
+Qazir menin kartamda qandai qosymşa servister jümis istep tūr?,kk-latn,услуги/проверить
+Qosylğan qyzmetter turaly tolyq mälimet ala alamyn ba?,kk-latn,услуги/проверить
+"Mende aqyly SMS-habarlama qosylğan ba, älde joq pa?",kk-latn,услуги/проверить
+"Şotymnan aqşa nege şeşilgenin bilmeimin, qosylğan opsialardy aityñyzşy.",kk-latn,услуги/проверить
+"Подскажите, какой остаток на моей банковской карте.",ru,баланс
+Мне нужна информация об остатке средств на счёте.,ru,баланс
+Где посмотреть остаток по карте?,ru,баланс
+"Как посмотреть, сколько осталось на карте после покупок?",ru,баланс
+Нужна запись на приём в офис.,ru,запись_в_отделение
+Я бы хотел записаться на приём в отделение.,ru,запись_в_отделение
+Хочу записаться на обслуживание в ближайший офис.,ru,запись_в_отделение
+Мне необходимо согласовать время личного визита в офис.,ru,запись_в_отделение
+Как привязать уже существующую карту?,ru,карты/привязать
+Я нашёл свою старую карту. Можно ли снова привязать её к приложению?,ru,карты/привязать
+"Можно ли добавить в приложение карту, которую я только что (снова) нашёл?",ru,карты/привязать
+"Покажите, пожалуйста, как привязать новую карту.",ru,карты/привязать
+Мою карту украли.,ru,карты/украденная_или_потерянная
+"Похоже, мою карту украли!",ru,карты/украденная_или_потерянная
+Мою карту украли — что мне делать?,ru,карты/украденная_или_потерянная
+"Не могу найти карту, она потерялась.",ru,карты/украденная_или_потерянная
+"Нужен вклад, с которого можно снимать деньги без потери процентов.",ru,новый_продукт/вклад
+Можно ли открыть вклад в валюте через мобильное приложение?,ru,новый_продукт/вклад
+Хочу положить деньги под проценты с возможностью пополнения.,ru,новый_продукт/вклад
+Какие сейчас условия по вкладам на полгода?,ru,новый_продукт/вклад
+Хочу открыть кредитную карту с льготным периодом.,ru,новый_продукт/карта
+"Какие документы нужны, чтобы заказать карту онлайн?",ru,новый_продукт/карта
+Хочу выпустить цифровую карту для безопасных покупок в интернете.,ru,новый_продукт/карта
+Хочу открыть карту с кешбэком на все покупки.,ru,новый_продукт/карта
+"Хочу узнать, одобрят ли мне кредит на полмиллиона рублей.",ru,новый_продукт/кредит
+Можно ли оформить кредит с доставкой денег на карту?,ru,новый_продукт/кредит
+Где посмотреть список доступных кредитных программ?,ru,новый_продукт/кредит
+Помогите оформить онлайн-заявку на получение кредита.,ru,новый_продукт/кредит
+"Пришёл в филиал за полчаса до закрытия, а двери уже закрыты.",ru,отделение/жалоба
+"Мне навязали платную страховку в отделении, сказав, что без неё не выдадут карту.",ru,отделение/жалоба
+Ваш сотрудник в отделении нахамил мне и отказался помогать.,ru,отделение/жалоба
+Почему в филиале так медленно обслуживают клиентов?,ru,отделение/жалоба
+Работает ли сейчас отделение рядом со станцией метро?,ru,отделение/контакты
+Подскажите адрес и телефон ближайшего отделения.,ru,отделение/контакты
+Где найти контакты руководителя отделения?,ru,отделение/контакты
+"Есть ли у вас отделение в моём районе, напишите контакты?",ru,отделение/контакты
+Почему задерживается перевод через Золотую Корону?,ru,переводы/входящие/золотая_корона
+"Мне прислали номер перевода Золотой Короны, но в приложении его нет.",ru,переводы/входящие/золотая_корона
+"Знакомый перевёл деньги через Золотую Корону, но на счёте их нет.",ru,переводы/входящие/золотая_корона
+Почему не зачисляется перевод с Золотой Короны?,ru,переводы/входящие/золотая_корона
+"Мне перекинули деньги, а карта всё ещё пустая.",ru,переводы/входящие/на_карту
+Почему задерживается зачисление перевода на мою карту?,ru,переводы/входящие/на_карту
+"Входящий перевод не зачислился на карту, помогите проверить.",ru,переводы/входящие/на_карту
+"Не пришли деньги, которые мне перевели утром.",ru,переводы/входящие/на_карту
+"Пытался скинуть деньги через Золотую Корону, но платёж сбросился.",ru,переводы/исходящие/золотая_корона
+При оформлении перевода через Золотую Корону вылетает сбой.,ru,переводы/исходящие/золотая_корона
+Почему не проходит перевод через Корону?,ru,переводы/исходящие/золотая_корона
+"Помогите, мне нужно срочно отправить перевод по Золотой Короне, но не выходит.",ru,переводы/исходящие/золотая_корона
+"Хочу перевести сумму знакомому, но система отклоняет платёж.",ru,переводы/исходящие/на_карту
+"Не уходят деньги по СБП, кнопка «Перевести» не срабатывает.",ru,переводы/исходящие/на_карту
+"Пытаюсь отправить перевод по номеру телефона, но операция не проходит.",ru,переводы/исходящие/на_карту
+После ввода кода из СМС перевод всё равно не проходит.,ru,переводы/исходящие/на_карту
+Мне нужно изменить параметры перевода.,ru,переводы/исходящие/отменить
+"Помогите, пожалуйста, отменить транзакцию, которую я совершил сегодня утром.",ru,переводы/исходящие/отменить
+Есть ли способ отменить транзакцию?,ru,переводы/исходящие/отменить
+"Пожалуйста, отмените мой последний перевод — это была ошибка. Это срочно! Нужно отменить его до того, как он будет окончательно проведен.",ru,переводы/исходящие/отменить
+Почему ваше приложение так сильно глючит и зависает?,ru,приложение/зависает
+Каждое нажатие срабатывает с огромной задержкой.,ru,приложение/зависает
+После последнего обновления программа начала жутко лагать.,ru,приложение/зависает
+"Не могу ничего сделать в приложении, оно всё время висит.",ru,приложение/зависает
+"Не грузится приложение, не могу зайти в свой профиль.",ru,приложение/не_открывается
+Почему не открывается мобильное приложение?,ru,приложение/не_открывается
+"Пробую зайти в приложение, но оно тут же сворачивается.",ru,приложение/не_открывается
+Приложение перестало запускаться со вчерашнего вечера.,ru,приложение/не_открывается
+"Не могу пройти авторизацию, так как не приходит код.",ru,приложение/не_приходит_код
+"Запросил код для авторизации, но сообщение не доставляется.",ru,приложение/не_приходит_код
+Почему-то не могу получить СМС-пароль для входа.,ru,приложение/не_приходит_код
+"Что делать, если код подтверждения для входа не приходит?",ru,приложение/не_приходит_код
+"Подскажите, как отказаться от подключённой ранее опции?",ru,услуги/отключить
+"Подскажите, где в приложении можно выключить подписку?",ru,услуги/отключить
+Хочу отписаться от всех платных сервисов банка.,ru,услуги/отключить
+Как отключить услугу «Уведомления об операциях»?,ru,услуги/отключить
+Где в приложении можно оформить платную подписку?,ru,услуги/подключить
+"Подключите, пожалуйста, автоплатёж для оплаты мобильной связи.",ru,услуги/подключить
+Хочу активировать кешбэк на выбранные категории.,ru,услуги/подключить
+Хочу оформить страховку для путешествий через ваше приложение.,ru,услуги/подключить
+Какие платные услуги подключены по моей карте?,ru,услуги/проверить
+"Можете подсказать, какие платные функции активированы на моей карте?",ru,услуги/проверить
+"Хочу проверить, есть ли у меня активные автоплатежи или подписки.",ru,услуги/проверить
+У меня включены платные СМС-уведомления или нет?,ru,услуги/проверить
+Охирги хариддан кейин картамда қанча маблағ қолди?,uz-cyrl,баланс
+Бугунги кунга карта ҳисобида қанча сўм бор?,uz-cyrl,баланс
+Картамдаги мавжуд қолдиқ миқдорини билсам бўладими?,uz-cyrl,баланс
+Иловада ҳисобдаги қолдиқ суммани қаердан кўриш мумкин?,uz-cyrl,баланс
+Бўлимга бориш учун олдиндан рўйхатдан ўтишим керак.,uz-cyrl,запись_в_отделение
+Бўлим ходими қабулига вақт белгилаш.,uz-cyrl,запись_в_отделение
+Офисга навбатсиз кириш учун ёзилиб қўймоқчиман.,uz-cyrl,запись_в_отделение
+Бўлимга боришга талон буюртма қилмоқчиман.,uz-cyrl,запись_в_отделение
+Картамни тизимингизга қандай улашим мумкин?,uz-cyrl,карты/привязать
+Йўқолган ёки ўғирланган картамни топиб олдим. Ҳисобимга кириш учун менга почта орқали юборилган янги картани барибир фаоллаштиришим керакми?,uz-cyrl,карты/привязать
+Картамни ҳисобимга боғламоқчиман.,uz-cyrl,карты/привязать
+Картани илова орқали фаоллаштира оламанми?,uz-cyrl,карты/привязать
+Кимдир картамни ўғирлаб кетди!,uz-cyrl,карты/украденная_или_потерянная
+"Агар картам ўғирланса, нима қилишим лозим?",uz-cyrl,карты/украденная_или_потерянная
+"Картамни ресторанда қолдирган деб ўйлагандим, лекин улар менда йўқ дейишди; энди у қаерда эканлигини билмайман. Кимдир ундан фирибгарлик мақсадида фойдаланаётган бўлиши мумкинлигидан жуда хавотирдаман. Буни текширишнинг бирор йўли борми?",uz-cyrl,карты/украденная_или_потерянная
+Картам ўғирланган. Ёрдам беринг!,uz-cyrl,карты/украденная_или_потерянная
+Фоизларини йўқотмасдан пул ечиб олиш мумкин бўлган омонат керак.,uz-cyrl,новый_продукт/вклад
+Банкдан яхши фоиз билан омонат очмоқчиман.,uz-cyrl,новый_продукт/вклад
+Бугунги кунда энг даромадли омонатни танлашга ёрдам беринг.,uz-cyrl,новый_продукт/вклад
+Пул йиғиш учун қайси омонат турини очган маъқул?,uz-cyrl,новый_продукт/вклад
+"Assalomu alaykum, menga yangi bank kartasi ochib bering.",uz-cyrl,новый_продукт/карта
+Менга энг қулай ва фойдали картани танлашга ёрдам беринг.,uz-cyrl,новый_продукт/карта
+Kartani uyga yetkazib berish xizmati bilan buyurtma qilsa bo‘ladimi?,uz-cyrl,новый_продукт/карта
+Plastik karta chiqarish uchun ariza qoldirmoqchi edim.,uz-cyrl,новый_продукт/карта
+"Hozirning o‘zida karta rasmiylashtirmoqchiman, ilovada qayerga bosay?",uz-cyrl,новый_продукт/карта
+Ҳисобимга иккинчи қўшимча карта буюртма қила оламанми?,uz-cyrl,новый_продукт/карта
+Карта очиш тарифлари ва шартларини қаердан кўрсам бўлади?,uz-cyrl,новый_продукт/карта
+"Mastercard kartasini ochish mumkinmi, qancha turadi?",uz-cyrl,новый_продукт/карта
+Бизнесни ривожлантириш учун кредит дастурлари борми?,uz-cyrl,новый_продукт/кредит
+Менга кафилсиз ва маълумотномасиз микроқарз олиш керак эди.,uz-cyrl,новый_продукт/кредит
+"Пенсионерларга кредит бериладими, шартлари қандай?",uz-cyrl,новый_продукт/кредит
+"Менга зудлик билан пул керак бўлиб турибди, ариза қанча вақтда кўриб чиқилади?",uz-cyrl,новый_продукт/кредит
+"Сизларнинг бўлим иш жадвалини бузади, эрталаб кечикиб очилади.",uz-cyrl,отделение/жалоба
+"Бўлим мутахассиси менга нотўғри маълумот бериб, зарар кўришимга сабаб бўлди.",uz-cyrl,отделение/жалоба
+"Марказдаги филиални текширишингизни сўрайман, хизмат сифати жуда паст.",uz-cyrl,отделение/жалоба
+"Офисдаги бирорта банкомат ишламаяпти, кассир эса нақд пул қабул қилмаяпти.",uz-cyrl,отделение/жалоба
+Менга энг яқин жойлашган бўлим қаерда?,uz-cyrl,отделение/контакты
+"Мен яшайдиган ҳудудда сизларнинг бўлим борми, контактини беринг?",uz-cyrl,отделение/контакты
+"Бугун офис соат нечагача ишлайди, иш жадвалини айтинг?",uz-cyrl,отделение/контакты
+Бўлимдаги менежернинг тўғридан-тўғри иш телефони қандай?,uz-cyrl,отделение/контакты
+"Золотая Корона билан юборилган пул картамга нега тушмаяпти, текшириб беринг?",uz-cyrl,переводы/входящие/золотая_корона
+"Текшириб беринг, Золотая Коронадан менга пул юборишган экан, лекин тушмабди.",uz-cyrl,переводы/входящие/золотая_корона
+"Олтин Тож ўтказмасининг коди бор, аммо иловада пул кўринмаяпти.",uz-cyrl,переводы/входящие/золотая_корона
+"Ҳозиргина Олтин тождан пул ўтказишди, картамдаги баланс ўша-ўша турибди.",uz-cyrl,переводы/входящие/золотая_корона
+Нега картамга ўтказилган пул бунчалик кечикяпти?,uz-cyrl,переводы/входящие/на_карту
+Амалиётлар тарихида картамга тушган пул чиқмаяпти.,uz-cyrl,переводы/входящие/на_карту
+"Менга пул ўтказиб беришди, лекин картамга ҳали тушмади.",uz-cyrl,переводы/входящие/на_карту
+"Дўстим пул юборганига икки соат бўлди, картамдаги баланс ўзгармади.",uz-cyrl,переводы/входящие/на_карту
+"Ҳисобимда пул етарли, лекин нега Олтин тож орқали пул юбориб бўлмайди?",uz-cyrl,переводы/исходящие/золотая_корона
+"Телефон рақами орқали Олтин тождан пул ташламоқчи бўлдим, ўтмаяпти.",uz-cyrl,переводы/исходящие/золотая_корона
+"Олувчининг исм-фамилиясини киритдим, аммо Олтин Тож ўтказмаяпти.",uz-cyrl,переводы/исходящие/золотая_корона
+Ўз картамдан Олтин тож орқали пул чиқариш ўхшамаяпти.,uz-cyrl,переводы/исходящие/золотая_корона
+Бошқа банк картасига пул жўнатиш мумкин бўлмаяпти.,uz-cyrl,переводы/исходящие/на_карту
+"Нима учун картага пул ўтказиш ишламаяпти, тушунтириб беринг?",uz-cyrl,переводы/исходящие/на_карту
+"Телефон рақами орқали пул ташламоқчи бўлдим, ўтмаяпти.",uz-cyrl,переводы/исходящие/на_карту
+"Бошқа картага пул ўтказа олмаяпман, хатолик беряпти.",uz-cyrl,переводы/исходящие/на_карту
+"Энди ўтказма қилишим шарт эмас, шунинг учун уни бекор қилмоқчиман.",uz-cyrl,переводы/исходящие/отменить
+Ўтказмани бекор қилиш учун кимга қўнғироқ қилишим керак?,uz-cyrl,переводы/исходящие/отменить
+"Илтимос, охирги транзакциямни бекор қилинг. Транзакцияни қандай бекор қилиш мумкин?",uz-cyrl,переводы/исходящие/отменить
+Нотўғри ҳисоб рақамига транзакция амалга ошириб юбордим!,uz-cyrl,переводы/исходящие/отменить
+Амалиёт бажараётганимда илова ўртада қотиб қолди.,uz-cyrl,приложение/зависает
+Нима учун иловангиз бунчалик кўп қотиб қолади?,uz-cyrl,приложение/зависает
+"Тугмани боссам, бир неча сония ўйланиб туриб кейин ишлаяпти.",uz-cyrl,приложение/зависает
+"Дастур босишга умуман жавоб бермаяпти, таққа тўхтаб қолди.",uz-cyrl,приложение/зависает
+"Иловага ҳеч кириб бўлмаяпти, нима бўлган ўзи?",uz-cyrl,приложение/не_открывается
+"Юкланиш доираси айланиб турибди, лекин илова очилмайди.",uz-cyrl,приложение/не_открывается
+"Нега илова ишламаяпти, қачон тузатилади?",uz-cyrl,приложение/не_открывается
+Дастур бошланғич саҳифадан нарига ўтмаяпти.,uz-cyrl,приложение/не_открывается
+"Ўн дақиқадан бери код кутяпман, ҳали йўқ.",uz-cyrl,приложение/не_приходит_код
+Тасдиқлаш коди келмагани учун тизимга кира олмаяпман.,uz-cyrl,приложение/не_приходит_код
+Телефонимга текширув коди бор СМС тушмади.,uz-cyrl,приложение/не_приходит_код
+"СМС-код келмай қолди, иловага қандай кираман?",uz-cyrl,приложение/не_приходит_код
+"Шахсий кабинетдан хизматни ўзим ўчира олмаяпман, ёрдам беринг.",uz-cyrl,услуги/отключить
+Карта бўйича суғурта хизматини ўчириб қўйишингизни сўрайман.,uz-cyrl,услуги/отключить
+"Менга бу хизмат энди керак эмас, ўчириб беринг.",uz-cyrl,услуги/отключить
+"Ҳар ой қандайдир хизмат учун пул ечиляпти, шуни ўчириш керак.",uz-cyrl,услуги/отключить
+Пуш-хабарнома ўрнига СМС-хабарнома хизматини ёқиб беринг.,uz-cyrl,услуги/подключить
+Менга карта бўйича суғурта хизматини улаш керак эди.,uz-cyrl,услуги/подключить
+"Қандай фойдали хизматларни улаш мумкин, рўйхатини кўрсатинг?",uz-cyrl,услуги/подключить
+"Салом, ҳисобимга қўшимча опция улаб бера оласизми?",uz-cyrl,услуги/подключить
+Қайси банк хизматлари учун пул тўлаётганимни аниқламоқчиман.,uz-cyrl,услуги/проверить
+Ҳозирги вақтда картам бўйича қандай қўшимча сервислар ишлаб турибди?,uz-cyrl,услуги/проверить
+"Картамга қандай пуллик хизматлар уланган, рўйхатини кўрсатинг.",uz-cyrl,услуги/проверить
+"Ассалому алайкум, картамга қандай хизматлар уланганини текшириб беринг.",uz-cyrl,услуги/проверить
+Hozir mening kartamda qancha pul borligini aytib bera olasizmi?,uz-latn,баланс
+Oylik maosh kartamda qancha pul borligini tekshirib bering.,uz-latn,баланс
+Kredit kartamda qancha foydalanish mumkin bo‘lgan limit qoldi?,uz-latn,баланс
+"Menga kartamning balansini tezda bilish kerak edi, yo‘lini ayting.",uz-latn,баланс
+Bo‘limga tashrif buyurish uchun talon olishim kerak.,uz-latn,запись_в_отделение
+Menga qulay vaqtga ofisga uchrashuv belgilab bering.,uz-latn,запись_в_отделение
+Shu hafta ichida ofisga kirishga vaqt belgilash kerak.,uz-latn,запись_в_отделение
+Ofisga tashrifni rasmiylashtirishim kerak.,uz-latn,запись_в_отделение
+Yangi kartani qanday ulashim mumkin?,uz-latn,карты/привязать
+Yangi kartani qanday qo‘shishim mumkin?,uz-latn,карты/привязать
+Kartani qanday ulashim kerak?,uz-latn,карты/привязать
+"Kartam qo‘limda, uni ilovaga qanday ulashim mumkin?",uz-latn,карты/привязать
+Kartam yo‘qolgani bo‘yicha kim bilan gaplashishim mumkin?,uz-latn,карты/украденная_или_потерянная
+Kartam yo‘qolib qoldi.,uz-latn,карты/украденная_или_потерянная
+"Kartamni topa olmayapman! Nima qilishim kerak? Kartam o‘g‘irlangan taqdirda, birinchi navbatda nima qilishim kerak?",uz-latn,карты/украденная_или_потерянная
+"Kartamni yo‘qotib qo‘ydim, endi nima qilishim kerak?",uz-latn,карты/украденная_или_потерянная
+Omonat ochish uchun eng kamida qancha pul qo‘yish kerak?,uz-latn,новый_продукт/вклад
+Foizlari har oy to‘lanadigan muddatli omonat ochmoqchi edim.,uz-latn,новый_продукт/вклад
+Mobil ilovada xorijiy valyutada omonat ochsa bo‘ladimi?,uz-latn,новый_продукт/вклад
+Hozir olti oylik omonatlarning shartlari qanday?,uz-latn,новый_продукт/вклад
+Bankingizda qanday kartalar mavjud?,uz-latn,новый_продукт/карта
+Yangi karta olish shartlari haqida ma'lumot bering.,uz-latn,новый_продукт/карта
+Yangi karta buyurtma qilmoqchiman.,uz-latn,новый_продукт/карта
+Oldindan tasdiqlangan kreditni kartamga qanday o‘tkazib olsam bo‘ladi?,uz-latn,новый_продукт/кредит
+Ipoteka rasmiylashtirish shartlari va boshlang‘ich to‘lovi qanday?,uz-latn,новый_продукт/кредит
+Kredit olish uchun qarz oluvchiga qanday talablar qo‘yiladi?,uz-latn,новый_продукт/кредит
+"Assalomu alaykum, menga kredit rasmiylashtirishga yordam bera olasizmi?",uz-latn,новый_продукт/кредит
+Bo‘limdagi yomon xizmat ko‘rsatish yuzasidan shikoyat qoldirmoqchiman.,uz-latn,отделение/жалоба
+Bo‘limda menga keraksiz pullik sug‘urtani majburlab ulab yuborishdi.,uz-latn,отделение/жалоба
+"Kassadagi xodima mijozlar bilan qo‘pol gaplashyapti, chora ko‘ringlar.",uz-latn,отделение/жалоба
+"Xodimlar telefon o‘ynab o‘tirishibdi, navbatdagi odamlarga e’tibor berishmaydi.",uz-latn,отделение/жалоба
+Yaqin oradagi bo‘limning manzili va telefon raqamini aytib bering.,uz-latn,отделение/контакты
+Sizlarning filial tushlik tanaffusisiz ishlaydimi?,uz-latn,отделение/контакты
+Shanba kuni ochiq bo‘ladigan bo‘limning kontaktlari qanday?,uz-latn,отделение/контакты
+"Umumiy koll-markazga emas, aynan filialning o‘ziga qanday qo‘ng‘iroq qilaman?",uz-latn,отделение/контакты
+"Uzcard kartamga Zolotaya Korona orqali pul o‘tkazishdi, lekin ko‘rinmayapti.",uz-latn,переводы/входящие/золотая_корона
+Zolotaya Korona orqali yuborilgan pul bekor bo‘ldimi? Menga yetib kelmadi.,uz-latn,переводы/входящие/золотая_корона
+"Akam Moskvadan Zolotaya Korona orqali pul jo‘natdi, yetib kelmadi.",uz-latn,переводы/входящие/золотая_корона
+"Mening nomimga Oltin toj bilan pul yuborilgan, lekin bankda ko‘rinmayapti.",uz-latn,переводы/входящие/золотая_корона
+"Tanishim kartamga pul o‘tkazdim dedi, lekin pul kelmadi.",uz-latn,переводы/входящие/на_карту
+Kartamga pul kelib tushgani haqida xabar kelmayapti.,uz-latn,переводы/входящие/на_карту
+"Kartamga pul o‘tkazilganini tekshirib bera olasizmi, balansim o‘sha-o‘sha.",uz-latn,переводы/входящие/на_карту
+"Kartamga pul tushmay qoldi, o‘tkazmalarda nosozlik bormi?",uz-latn,переводы/входящие/на_карту
+"Qabul qiluvchi ma’lumotlarini kiritdim, lekin Oltin toj tugmasi ishlamayapti.",uz-latn,переводы/исходящие/золотая_корона
+"Humo kartamdan Oltin Toj bilan pul yuborishga harakat qilsam, rad etyapti.",uz-latn,переводы/исходящие/золотая_корона
+SMS-kodni kiritganimdan keyin ham Zolotaya Korona o‘tkazmasi bekor bo‘lyapti.,uz-latn,переводы/исходящие/золотая_корона
+"Ilova orqali Oltin toj bilan pul jo‘natib bo‘lmayapti, qotib qolyapti.",uz-latn,переводы/исходящие/золотая_корона
+"Telefon raqami orqali pul yuborishga harakat qilsam, o‘tmayapti.",uz-latn,переводы/исходящие/на_карту
+Mening kartamdan pul o‘tkazmalari yopib qo‘yilganmi?,uz-latn,переводы/исходящие/на_карту
+"Zudlik bilan boshqa kartaga pul tashlashim kerak, yordam bering.",uz-latn,переводы/исходящие/на_карту
+"Kartamda pul bor, lekin boshqa odamga o‘tkazib bo‘lmayapti.",uz-latn,переводы/исходящие/на_карту
+"Bugun ertalab bir tranzaksiya amalga oshirgan edim, endi uni bekor qilmoqchiman.",uz-latn,переводы/исходящие/отменить
+"Iltimos, tranzaksiyani bekor qilishim kerak!",uz-latn,переводы/исходящие/отменить
+O‘tkazmani bekor qilishim kerak.,uz-latn,переводы/исходящие/отменить
+O‘tkazmani bekor qilish lozim.,uz-latn,переводы/исходящие/отменить
+Bir bo‘limdan boshqasiga o‘tganimda ilova osilib qolyapti.,uz-latn,приложение/зависает
+"Sahifani pastga tushirib bo‘lmayapti, ekran muzlab qolgan.",uz-latn,приложение/зависает
+"Ekranga bossam ham hech narsa o‘zgarmayapti, qotib qolgan.",uz-latn,приложение/зависает
+"Bugun ilovangiz juda sekin ishlayapti, asabga tegyapti.",uz-latn,приложение/зависает
+"Shaxsiy hisobimga kira olmayapman, ilova ishlamayapti.",uz-latn,приложение/не_открывается
+"Kirishga harakat qilsam, dastur qotib qolyapti.",uz-latn,приложение/не_открывается
+"Ilova ekranida faqat logotip turibdi, ichkariga kirmayapti.",uz-latn,приложение/не_открывается
+"Ilova bosishga umuman javob bermayapti, qotib qolgan.",uz-latn,приложение/не_открывается
+"Avtorizatsiyadan o‘ta olmayapman, kod kelmayapti.",uz-latn,приложение/не_приходит_код
+Tekshiruv kodi kelmagani sababli tizimga kira olmayapman.,uz-latn,приложение/не_приходит_код
+"Raqamimga kirish paroli kelmayapti, nima qilsa bo‘ladi?",uz-latn,приложение/не_приходит_код
+Ilovaga kiradigan parolni ola olmayapman.,uz-latn,приложение/не_приходит_код
+Kartamdagi pullik xizmatni o‘chirmoqchiman.,uz-latn,услуги/отключить
+Xizmat ko‘rsatishni bekor qilish uchun ariza qoldirmoqchiman.,uz-latn,услуги/отключить
+Ilovada pullik obunani qayerdan bekor qilsa bo‘ladi?,uz-latn,услуги/отключить
+Hisobimdagi barcha qo‘shimcha xizmatlarni o‘chirib tashlang.,uz-latn,услуги/отключить
+Kartamga SMS-xabarnoma xizmatini yoqmoqchiman.,uz-latn,услуги/подключить
+"Oylik paket xizmatini faollashtirmoqchiman, qanday qilaman?",uz-latn,услуги/подключить
+"Salom, hisobimga qo‘shimcha opsiya ulab bera olasizmi?",uz-latn,услуги/подключить
+Bankning yangi servisiga ulanish uchun ariza qoldirmoqchi edim.,uz-latn,услуги/подключить
+"Kartamga sug‘urta xizmati ulanib qolmaganmi, tekshirib bering.",uz-latn,услуги/проверить
+Qaysi bank xizmatlari uchun pul to‘layotganimni aniqlamoqchiman.,uz-latn,услуги/проверить
+Shaxsiy kabinetdan ulangan barcha xizmatlarni qanday ko‘rish mumkin?,uz-latn,услуги/проверить
+Ilovada pullik obunalarimni qayerdan ko‘rsam bo‘ladi?,uz-latn,услуги/проверить
