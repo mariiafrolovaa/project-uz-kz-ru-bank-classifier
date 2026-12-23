@@ -44,12 +44,12 @@ def run_cli(
     pipeline: ClassificationPipeline,
     threshold: float = DEFAULT_TOPIC_THRESHOLD,
 ) -> None:
-    print("Классификатор обращений запущен!")
+    print("Введите текст")
     print("Введите exit для выхода.\n")
 
     while True:
         try:
-            text = input("Обращение: ").strip()
+            text = input("Текст: ").strip()
         except (EOFError, KeyboardInterrupt):
             print("\nРабота завершена.")
             break

@@ -18,7 +18,7 @@ class ClassificationResult:
 
 
 class ClassificationPipeline:
-    """Объединяет определение языка и классификацию тематики."""
+    """Объединение классификации языка и тематики."""
 
     def __init__(
         self,

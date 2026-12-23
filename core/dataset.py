@@ -62,7 +62,7 @@ class Dataset:
             case slice():
                 return type(self)(self._examples[index])
             case _:
-                raise TypeError(f"индекс должен быть int или slice, а не {type(index).__name__}")
+                raise TypeError(f"индекс должен быть int или slice")
 
     def __add__(self, other: object) -> Self:
         if not isinstance(other, Dataset):
@@ -142,7 +142,6 @@ class Dataset:
 
 
 def _detect_delimiter(header_line: str) -> str:
-    """Google Таблицы дают «,», русский Excel — «;»."""
     return ";" if header_line.count(";") > header_line.count(",") else ","
 
 
